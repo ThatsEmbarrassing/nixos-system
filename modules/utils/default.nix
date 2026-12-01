@@ -4,5 +4,6 @@
 
     ./docker.nix
     ./flatpak.nix
+    ./ollama.nix
   ];
 }
